@@ -12,13 +12,13 @@
 
 stdenv.mkDerivation rec {
   name = "elixir-${version}";
-  version = "1.21.0-dev-2026-10-30";
+  version = "1.21.0-rc.0";
 
   src = fetchFromGitHub {
     owner = "elixir-lang";
     repo = "elixir";
-    rev = "669f8481992a14820cd155d291aded6d41994b54";
-    hash = "sha256-Sc1iI6Ga72gqm3LAB/hUaJXHGefSg+2ASr4e3u3XmR4=";
+    rev = "v${version}";
+    hash = "sha256-zkl6i2fiIPbLR1GP0FhYPK5jOaCJ+Mi3aFRRujWr7bk=";
   };
 
   buildInputs = [
