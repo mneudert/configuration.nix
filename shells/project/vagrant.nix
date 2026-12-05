@@ -14,6 +14,7 @@ stdenv.mkDerivation rec {
     automake
     libtool
     libxml2
+    openssl
     zlib
 
     ruby
