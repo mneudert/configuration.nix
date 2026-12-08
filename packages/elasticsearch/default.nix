@@ -7,11 +7,11 @@
 
 stdenv.mkDerivation rec {
   name = "elasticsearch-${version}";
-  version = "9.5.7";
+  version = "9.6.0";
 
   src = fetchurl {
     url = "https://artifacts.elastic.co/downloads/elasticsearch/elasticsearch-${version}-linux-x86_64.tar.gz";
-    hash = "sha256-Fdcu3AefCqU6LlLbHuitXgOjtTaavkQ+QC2uh5nezfc=";
+    hash = "sha256-2HPvp2abbEI+eRwqOKo0OM2ESnqwnekg08VhRrqE2nA=";
   };
 
   patches = [ ./elasticsearch-env.patch ];
